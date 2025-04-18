@@ -3,7 +3,7 @@ This repository contains a complete and practical guide to learn how to use **[P
 🛠️ A tool for managing dependencies and virtual environments in Python projects.
 <a name="readme-top"></a>
 
-## 📁 Table of Contents
+## Table of Contents
 
 - [Poetry (Dependency Manager)](#poetry-dependency-manager)
   - [Requirements](#requirements)
