@@ -79,15 +79,15 @@ pip --version
 
 The command presents a list of environment types: Venv or Conda.
     
-![Command palette](/images/command_palette.png)
+![command_palette](https://github.com/user-attachments/assets/aa6d9b4c-91d7-4c19-baa6-d0eb0634cd92)
 
 - Then type **"Python: Select Interpreter"** and press enter:
 
-![Select interpreter](/images/select_interpreter.png)
+![select_interpreter](https://github.com/user-attachments/assets/a438fb7c-c9f4-49ae-9320-bf5696da3c08)
   
 - Finally in the dropdown, choose the Python interpreter that has the name `('.venv': Poetry)` and you are done
 
-![Choose interpreter](/images/choose_interpreter.png)
+![choose_interpreter](https://github.com/user-attachments/assets/7c78fba0-6a77-4bc9-917c-b95b5c3a95e9)
 
 ***Note:*** Automatic Python Interpreter Selection
 
