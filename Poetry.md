@@ -1,7 +1,8 @@
+<a name="readme-top"></a>
+
 This repository contains a complete and practical guide to learn how to use **[Poetry](https://python-poetry.org/)**. 
 
 🛠️ A tool for managing dependencies and virtual environments in Python projects.
-<a name="readme-top"></a>
 
 ## 📁 Table of Contents
 
