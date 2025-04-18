@@ -23,7 +23,7 @@ This repository contains a complete and practical guide to learn how to use **[P
 - 📦 Pip ([official installation](https://pip.pypa.io/en/stable/installation/))
 - 📦 Poetry ([official installation](https://python-poetry.org/docs/#installation))
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top">back to top</a></p>
 
 ### Installation steps
 
@@ -48,7 +48,7 @@ pip --version
   pip install poetry
 ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top">back to top</a></p>
 
 ## Running the Project
 
@@ -109,7 +109,7 @@ The command presents a list of environment types: Venv or Conda.
   poetry install
   ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top">back to top</a></p>
 
 ## Useful resources
 
@@ -127,4 +127,4 @@ The command presents a list of environment types: Venv or Conda.
 
 - [Git_Documentacion](https://git-scm.com/docs)
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top">back to top</a></p>
