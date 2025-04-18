@@ -22,6 +22,7 @@ Ready to start programming with Python? This practical guide will show you how t
 **3.** El instalador se abrira, asegurate de seleccionar ambos checkbox antes de dar click en _**"Install Now"**_.
 
 **Use admin privileges when installing py.exe:** Da al instalador todos los permisos necesarios para que Python funcione sin problemas en tu computadora.
+
 **Add python.exe to PATH:** Permitiéndote ejecutar comandos de Python directamente desde la terminal.
 
 ![image](https://github.com/user-attachments/assets/43f7d41b-a380-4719-87e5-909ea6ad8cfb)
