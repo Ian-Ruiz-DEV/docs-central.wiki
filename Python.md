@@ -1,18 +1,19 @@
 <a name="top"></a>
 
-# How to install Python in Windows
+# 📁 Introduction
 
 Ready to start programming with Python? This practical guide will show you how to install Python easily and how to make sure your environment is set up correctly.
 
-## 📁 Table of Contents
+## Table of Contents
 
-- [Step by step](#step-by-tep)
-- [Validate the Installation](#validate-the-installation)
+- [How to install Python](#how-to-install-python)
+- [Validate the installation](#validate-the-installation)
 - [Useful resources](#useful-resources)
   - [Python](#python)
   - [pip](#pip)
+- [Feedback area](#feedback-area)
 
-## Step by step 
+## How to install Python
 
 **1.** Visita la pagina oficial para descargas de [Python](https://www.python.org/downloads/) y da clic en `Download Python`.
 
@@ -96,4 +97,15 @@ With these steps, you will have the foundation to run your first codes and explo
 - [pip install](https://pip.pypa.io/en/stable/installation/)
 - [How to use pip](https://note.nkmk.me/en/python-pip-usage/)
 
+## Feedback area
+
+If you have any comments on the documentation you just read and want me to add or update some information, let me know with a [new issue](https://github.com/Ian-Ruiz-DEV/docs-central/issues). Use the documentation template and fill in with the requested information, I will work on it ASAP!
+
+Best regards.
+
+***Ian Alexander Ruiz González*** - _QA Automation Tester_
+
 <p align="right"><a href="#top">back to top</a></p>
+
+
+
