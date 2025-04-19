@@ -49,8 +49,8 @@ pip --version
 
 **4.** Install poetry
 
-```
-  pip install poetry
+```bash
+pip install poetry
 ```
 
 <p align="right"><a href="#readme-top">back to top</a></p>
@@ -63,21 +63,21 @@ pip --version
 
 **1.** Clone the repo
 
-  ```
-  git clone https://github.com/repo
-  ```
+```
+git clone https://github.com/repo
+```
 
 **2.** Navigate to the root folder and create a virtual environment with poetry.
 
 ```
-  poetry config virtualenvs.in-project true
+poetry config virtualenvs.in-project true
 ```
 
 **3.** Make sure you choose the Python interpreter that has the name `('.venv': Poetry)` for your Visual Studio Code.
 
-  ```
-  poetry env use python
-  ```
+```
+poetry env use python
+```
 
 **4.** Setting Python Virtual Environment for VSCode
 
@@ -102,21 +102,21 @@ The command presents a list of environment types: Venv or Conda.
 
 - You can alternatively add the following line of code to your VSCode `settings.json` file so that your text editor can automatically detect any `.venv` folder in your project workspace and set it as the default Python interpreter:
   
-  ```
-  "python.venvPath": "${workspaceFolder}/.venv",
-  ```
+```
+"python.venvPath": "${workspaceFolder}/.venv",
+```
 
 **5.** Activate virtual environment
 
-  ```
-  poetry shell
-  ```
+```
+poetry shell
+```
 
 **6.** Install dependencies from `pyproject.toml`
 
-  ```
-  poetry install
-  ```
+```
+poetry install
+```
 
 <p align="right"><a href="#readme-top">back to top</a></p>
 
