@@ -11,6 +11,8 @@ This practical guide will show you how to install and use **[Poetry (Dependency 
   - [Installation steps](#installation-steps)
   - [Validate software installation](#validate-software-installation)
 - [Running the Project](#running-the-project)
+  - [Project with toml file](#project-with-toml-file)
+  - [New project without toml file](#new-project-without-toml-file)
 - [Useful resources](#useful-resources)
   - [Python](#python)
   - [VSCode](#vscode)
@@ -23,20 +25,20 @@ Tool for dependency management and packaging in Python. It allows you to declare
 
 ### Requirements
 
-- 📦 VSCode ([official installation](https://code.visualstudio.com/docs/setup/setup-overview))
-- 📦 Python 3.9 or higher ([official installation](https://www.python.org/downloads/))
-- 📦 Pip ([official installation](https://pip.pypa.io/en/stable/installation/))
-- 📦 Poetry ([official installation](https://python-poetry.org/docs/#installation))
+- 📦 [VSCode](https://code.visualstudio.com/download)
+- 📦 [Python 3.9+](https://www.python.org/downloads/)
+- 📦 [pip](https://pip.pypa.io/en/stable/installation/)
+- 📦 [Poetry](https://python-poetry.org/docs/#installation)
 
 <p align="right"><a href="#readme-top">back to top</a></p>
 
 ### Installation steps
 
-**1.** Install VSCode (skip if already installed)
+**1.** Download and install VSCode
 
 ➡️ [Download from official website](https://code.visualstudio.com/download)
 
-**2.** Install Python (skip if already installed)
+**2.** Download and install Python
 
 ➡️ [Download from official website](https://www.python.org/downloads/)
 
@@ -55,34 +57,33 @@ pip install poetry
 
 <p align="right"><a href="#readme-top">back to top</a></p>
 
-## Validate software installation
+### Validate software installation
 
 **1.** Clone the repo
 
 ## Running the Project
 
-**1.** Clone the repo
+To start with ...
 
-```
-git clone https://github.com/repo
-```
+### Project with toml file
 
-**2.** Navigate to the root folder and create a virtual environment with poetry.
+Description
 
-```
+**1.** Navigate to the root folder and create a virtual environment with poetry.
+
+```bash
 poetry config virtualenvs.in-project true
 ```
 
-**3.** Make sure you choose the Python interpreter that has the name `('.venv': Poetry)` for your Visual Studio Code.
+**2.** Make sure you choose the Python interpreter that has the name `('.venv': Poetry)` for your Visual Studio Code.
 
-```
+```bash
 poetry env use python
 ```
 
-**4.** Setting Python Virtual Environment for VSCode
+**3.** Setting Python Virtual Environment for VSCode
 
 🚨***Important:*** You must select the Python interpreter for your Visual Studio Code workspace so that it can recognize the packages installed in your Poetry virtual environment.
-
 
 - Open the Command Palette `ctrl + shift + p`
 
@@ -108,14 +109,44 @@ The command presents a list of environment types: Venv or Conda.
 
 **5.** Activate virtual environment
 
-```
+```bash
 poetry shell
 ```
 
 **6.** Install dependencies from `pyproject.toml`
 
-```
+```bash
 poetry install
+```
+
+<p align="right"><a href="#readme-top">back to top</a></p>
+
+### New project without toml file
+
+If you are working with a new project that doesn't have a `pyproject.toml` and `poetry.lock` files, then you can generate them by executing the following commands from the root folder:
+
+**1.**  Run the `poetry init` command for `.toml` and `.lock` file generation. And fill out all the prompts
+
+```
+  C:\Users\user\new-project> poetry init  
+```
+
+**2.** Create your virtual environment using the `poetry env use python` command. This will generate a `.venv` in the root of your project
+
+```
+   C:\Users\user\new-project> poetry env use python
+```
+
+**3.** Activate virtual environment using the `poetry shell` command
+
+```
+   C:\Users\user\new-project> poetry shell
+```
+
+**4.** Add the dependencies you need for your project using the `poetry add` command
+
+```
+   (new-project-py3.12)C:\Users\user\new-project> poetry add robotframework
 ```
 
 <p align="right"><a href="#readme-top">back to top</a></p>
