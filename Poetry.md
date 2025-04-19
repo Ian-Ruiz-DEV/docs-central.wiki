@@ -107,13 +107,13 @@ The command presents a list of environment types: Venv or Conda.
 "python.venvPath": "${workspaceFolder}/.venv",
 ```
 
-**5.** Activate virtual environment
+**4.** Activate virtual environment
 
 ```bash
 poetry shell
 ```
 
-**6.** Install dependencies from `pyproject.toml`
+**5.** Install dependencies from `pyproject.toml`
 
 ```bash
 poetry install
