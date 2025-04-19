@@ -13,7 +13,9 @@ This practical guide will show you how to install and use **[git](https://git-sc
   - [Special posfix for multiple test cases](#special-posfix-for-multiple-test-cases)
 - [Visual Representation of Branches](#visual-representation-of-branches)
 - [Git Commit Conventions](#git-commit-conventions)
-- [Development Workflow](#development-workflow)
+- [General Project Workflow](#general-project-workflow)
+  - [Development workflow via Github Issues](#development-workflow-via-github-issues)
+  - [Typical Development Workflow](#typical-development-workflow)
 - [Useful resources](#useful-resources)
   - [Commits](#commits)
 - [Feedback area](#feedback-area)
@@ -25,12 +27,16 @@ Description
 ### Permanent
 
 There are **only 2** permanent branches that will **always** exist within the project:
-- `main` - This branch represents the latest stable version of our system and has versioning (i.e _v1.0, v2.0, etc.._) and is exposed to the end consumer of our system
-- `develop`  - This branch is used for developing our system. This branch is created from our ``main`` branch. This branch is exclusively exposed to developers or team members who participate in changes to the system/project
+
+- `main` - This branch represents the latest stable version of our system and has versioning (e.g. _v1.0, v2.0, etc.._) and is exposed to the end consumer of our system.
+
+- `develop`  - This branch is used for developing our system. This branch is created from our ``main`` branch. This branch is exclusively exposed to developers or team members who participate in changes to the system/project.
+
 
 ### Temporary
 
-The following is a list of branches that are created **temporarily** with a specific purpose  
+The following is a list of branches that are created **temporarily** with a specific purpose:
+
 - `comp` - Any task that has to do with the creation, deletion or modification of a **component** of our system. 
 -  `testcase` - Any task that has to do with the creation, deletion or modification of a **test case** in our system. 
 - `hotfix`  - This branch is created when a bug has been found in the **stable version of our system which is already being consumed by end user in a production environment**. This branch is intended to stem out from, and only from, `main` and is used for fixing any urgent bug as quickly as possible.
@@ -148,9 +154,63 @@ add:       add new test case for user profile management
 
 <p align="right"><a href="#top">back to top</a></p>
 
-## Development Workflow
+## General project workflow
 
-Here’s a typical development workflow:
+Description about the methology in my projects... The development of test suites is divided into 3 phases:
+
+**1. Phase One: Component creation** - In this phase we create the code logic for each component basing ourselves in the diagrams created for our system.
+
+**2. Phase Two: Test case creation and Gherkin** -In this phase we create the code logic for each test case and the corresponding Gherkin keywords that will be needed in order to run said test case.
+
+**3. Phase Three: Integration of test cases and troubleshooting** - This is the **only phase** where we run our test suites or test cases and check for any issues that might occur and fix them.
+
+### Development workflow via Github Issues
+
+***1.*** First you create an github issue with a detailed description of what is needed to be done.
+
+image
+
+***2.*** Choose and fill out the corresponding issue template. Make sure to add labels, assignees, and add it to the project KanBan.
+
+image
+
+***3.*** Update KanBan status for the issue,and create a branch from the issue by clicking `create branch from issue`. In the image below the status of the issue was changed to "In Progress" and a branch was created from the issue.
+
+image
+
+***4.*** Go to your Code Editor and switch to the remote branch created from the issue using the `git switch <branch_name>` command:
+
+image
+
+***5.*** Work on your branch, push your changes to remote and once all changes are ready create a Pull Request.
+
+image
+
+***6.*** Make sure that the Pull Request is pointing towards the `develop` branch. And also make sure that the Pull Request specifies the Issue that it is intended to close. You can do this by manually looking for said issue by clicking the development section of the Pull Request:
+
+image
+
+***7.*** Merge the Pull Request and delete the branch. If you correctly connected the Issue with the Pull Request, the Issue should be marked as closed by its own in the Issues section of the repository:
+
+- Here we see the issue as closed and the icon of the Pull Request related to said issue.
+
+image
+
+- A more detailed view when clicking the issue:
+
+image
+
+***Note:*** An issue can be reopened multiple times. In such cases you must recreate or restore the branch for said issue by repeating step 3 above, and creating a new Pull Request. An issue can have multiple Pull Requests connected to it.
+
+image
+
+- 🚨***Important:*** When reopening an issue and recreating a branch for said issue double check that you have **the latest changes from the `develop` branch**. Otherwise you will have the old version of the codebase from the date in which the issue was last closed **(e.g. 2 weeks ago, a month ago, etc...)**
+
+<p align="right"><a href="#top">back to top</a></p>
+
+### Typical Development Workflow
+
+Description
 
 **1. Create a Branch:** Start by creating a new branch for your work. Branch names should be descriptive and indicate the purpose of the changes you’re making.
 
