@@ -1,10 +1,10 @@
 <a name="readme-top"></a>
 
-This repository contains a complete and practical guide to learn how to use **[Poetry](https://python-poetry.org/)**. 
+# 📁 Introdcution
 
-🛠️ A tool for managing dependencies and virtual environments in Python projects.
+This repository contains a complete and practical guide to learn how to use **[Poetry](https://python-poetry.org/)**. A tool for managing dependencies and virtual environments in Python projects.
 
-## 📁 Table of Contents
+## Table of Contents
 
 - [Poetry (Dependency Manager)](#poetry-dependency-manager)
   - [Requirements](#requirements)
@@ -128,4 +128,15 @@ The command presents a list of environment types: Venv or Conda.
 
 - [Git_Documentacion](https://git-scm.com/docs)
 
-<p align="right"><a href="#readme-top">back to top</a></p>
+<p align="right"><a href="#top">back to top</a></p>
+
+## Feedback area
+
+If you have any comments on the documentation you just read and want me to add or update some information, let me know with a [new issue](https://github.com/Ian-Ruiz-DEV/docs-central/issues). Use the documentation template and fill in with the requested information, I will work on it ASAP!
+
+Best regards.
+
+***Ian Alexander Ruiz González*** - _QA Automation Tester_
+
+<p align="right"><a href="#top">back to top</a></p>
+
