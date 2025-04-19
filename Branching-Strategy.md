@@ -160,7 +160,7 @@ Description about the methology in my projects... The development of test suites
 
 **1. Phase One: Component creation** - In this phase we create the code logic for each component basing ourselves in the diagrams created for our system.
 
-**2. Phase Two: Test case creation and Gherkin** -In this phase we create the code logic for each test case and the corresponding Gherkin keywords that will be needed in order to run said test case.
+**2. Phase Two: Test case creation and Gherkin** - In this phase we create the code logic for each test case and the corresponding Gherkin keywords that will be needed in order to run said test case.
 
 **3. Phase Three: Integration of test cases and troubleshooting** - This is the **only phase** where we run our test suites or test cases and check for any issues that might occur and fix them.
 
