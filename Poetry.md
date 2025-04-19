@@ -2,20 +2,23 @@
 
 # 📁 Introduction
 
-This repository contains a complete and practical guide to learn how to use **[Poetry](https://python-poetry.org/)**. A tool for managing dependencies and virtual environments in Python projects.
+This practical guide will show you how to install and use **[Poetry (Dependency Manager)](https://python-poetry.org/)** easily and how to make sure your environment is set up correctly.
 
 ## Table of Contents
 
-- [Poetry (Dependency Manager)](#poetry-dependency-manager)
+- [Poetry](#poetry)
   - [Requirements](#requirements)
   - [Installation steps](#installation-steps)
+  - [Validate software installation](#validate-software-installation)
 - [Running the Project](#running-the-project)
 - [Useful resources](#useful-resources)
   - [Python](#python)
   - [VSCode](#vscode)
   - [Git](#git)
 
-## Poetry (Dependency Manager)
+## Poetry
+
+Tool for dependency management and packaging in Python. It allows you to declare the libraries your project depends on and manages (installs and updates) them automatically. Poetry provides a lock file to ensure repeatable installations and compiles your project for distribution.
 
 ### Requirements
 
@@ -50,6 +53,10 @@ pip --version
 ```
 
 <p align="right"><a href="#readme-top">back to top</a></p>
+
+## Validate software installation
+
+**1.** Clone the repo
 
 ## Running the Project
 
