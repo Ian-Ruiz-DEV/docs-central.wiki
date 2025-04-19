@@ -2,6 +2,7 @@
 
 In this Wiki you will find concepts, guides, manuals and all relevant documentation to understand and use my different projects.
 
+- 📑[Branching Strategy](https://github.com/Ian-Ruiz-DEV/docs-central/wiki/Branching-Strategy)
 - 📑[Python](https://github.com/Ian-Ruiz-DEV/docs-central/wiki/Python)
 - 📑[Poetry](https://github.com/Ian-Ruiz-DEV/docs-central/wiki/Poetry)
 - 📑[Template](https://github.com/Ian-Ruiz-DEV/docs-central/wiki/Template)
