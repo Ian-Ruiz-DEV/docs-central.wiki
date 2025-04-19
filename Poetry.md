@@ -15,6 +15,7 @@ This practical guide will show you how to install and use **[Poetry (Dependency 
   - [Python](#python)
   - [VSCode](#vscode)
   - [Git](#git)
+- [Feedback area](#feedback-area)
 
 ## Poetry
 
