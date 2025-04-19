@@ -36,6 +36,8 @@ The following is a list of branches that are created **temporarily** with a spec
 - `hotfix`  - This branch is created when a bug has been found in the **stable version of our system which is already being consumed by end user in a production environment**. This branch is intended to stem out from, and only from, `main` and is used for fixing any urgent bug as quickly as possible.
 - `bugfix` -  This branch is created when a bug has been detected in the ``develop`` branch and is going to be fixed
 
+<p align="right"><a href="#top">back to top</a></p>
+
 ## Branch relationships
 
 Description 
@@ -84,11 +86,13 @@ Description
 - **Creating a branch** from here is **not allowed** unless it is **local**
 - Once merged, branch should be deleted from remote
 
+<p align="right"><a href="#top">back to top</a></p>
+
 ## Branch Posfix Naming Conventions
 
 When creating one of the allowed temporary branches (``testcase``,``comp``,``bugfix``, ``hotfix`` ) a tag or identifier must always be added and seperated with a ``/``  upon the creation of the remote branch. 
 
-_For example:_
+For example:
 
 ```
 testcase/tc001-test-case
@@ -101,10 +105,13 @@ hotfix/security-patch
 
 Sometimes you will be tasked to create more than one test case within a branch. In this case you write the range of test cases as a posfix and append the test suite name. In the example below you have as a task to write the tests number `10` through `12` in the `authentification` test suite. 
 
-**Note:** the prefix is still `testcase/` even though there are multiple test cases to be created
+***Note:*** the prefix is still `testcase/` even though there are multiple test cases to be created.
+
 ```
 testcase/10-12-ts01-authentification
 ```
+
+<p align="right"><a href="#top">back to top</a></p>
 
 ## Visual Representation of Branches
 
