@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-# 📁 Introduction
+# 📁 Introduction (In progress)
 
 Ready to start programming with Python? This practical guide will show you how to install [Python](https://www.python.org/) easily and how to make sure your environment is set up correctly.
 
