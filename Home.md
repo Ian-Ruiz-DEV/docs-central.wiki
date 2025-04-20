@@ -5,6 +5,7 @@ In this Wiki you will find concepts, guides, manuals and all relevant documentat
 ## Standars
 
 - 📑[Branching Strategy](https://github.com/Ian-Ruiz-DEV/docs-central/wiki/Branching-Strategy)
+- 📑[Testing Concepts](https://github.com/Ian-Ruiz-DEV/docs-central/wiki/Testing-Concepts)
 
 ## Installation manuals
 
